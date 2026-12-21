@@ -16,7 +16,7 @@ Portal de fãs **não oficial** e interativo dedicado à série americana *The O
 - Escritório de Scranton clicável, com 9 ambientes
 - Sinopses detalhadas em português de todos os episódios
 - Área "Assistir": clipes oficiais embarcados e atalhos "Assistir legalmente" para os streamings licenciados no Brasil (Netflix, Prime Video e HBO Max, disponibilidade conferida em 21/12/2026 — catálogos mudam)
-- Fotos dos atores nas fichas dos 33 personagens (licença livre do Wikimedia Commons, com crédito e licença em cada ficha) e ilustrações originais das cenas das 24 frases, com a frase como legenda; copiar/compartilhar envia a frase como quote formatado
+- Ilustrações originais caracterizadas dos 33 personagens nas fichas e clipes oficiais embarcados do canal The Office US (NBC/Peacock) em 32 fichas, para ver os atores caracterizados em cena; ilustrações originais das cenas das 24 frases, com a frase como legenda; copiar/compartilhar envia a frase como quote formatado
 
 ## Limites conhecidos desta versão
 
