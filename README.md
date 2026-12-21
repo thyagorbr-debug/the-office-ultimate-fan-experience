@@ -14,10 +14,12 @@ Portal de fãs **não oficial** e interativo dedicado à série americana *The O
 - Curiosidades e bastidores com fontes, separados em confirmado / curiosidade / interpretação, e linha do tempo
 - Jogos: Dundie Awards votável, quiz de personalidade, quiz de conhecimentos em 3 níveis, The Jim Look, Meu Escritório, gerador de memes, Bingo, ranking e comparação de personagens
 - Escritório de Scranton clicável, com 9 ambientes
+- Sinopses detalhadas em português de todos os episódios
+- Área "Assistir": clipes oficiais embarcados e atalhos "Assistir legalmente" para os streamings licenciados no Brasil (Netflix, Prime Video e HBO Max, disponibilidade conferida em 21/12/2026 — catálogos mudam)
 
 ## Limites conhecidos desta versão
 
-- Sinopses detalhadas cobrem 30 episódios landmark; nos demais o campo está marcado como pendente (nada foi inventado).
+- Episódios completos dublados/legendados ficam nos streamings licenciados; o site embarca apenas clipes oficiais.
 - Votos e favoritos valem apenas para a sessão do navegador (site estático, sem banco de dados).
 
 ## Aviso
